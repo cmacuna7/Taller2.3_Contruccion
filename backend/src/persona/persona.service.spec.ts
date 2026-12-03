@@ -13,7 +13,7 @@ describe('PersonaService', () => {
     save: jest.Mock<(persona: Persona) => Promise<Persona>>,
     find: jest.Mock<() => Promise<Persona[]>>,
     findOneBy: jest.Mock<(id: {id_persona: string}) => Promise<Persona | null>>,
-    update: jest.Mock<(id: string, updatePersonaDto: any) => Promise<void>>,
+    update: jest.Mock<(id: string, updatePersonaDto: Partial<Persona>) => Promise<void>>,
     remove: jest.Mock<(persona: Persona) => Promise<void>>,
   }
 
