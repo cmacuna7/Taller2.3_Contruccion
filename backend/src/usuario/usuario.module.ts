@@ -1,9 +1,9 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { Persona } from '../persona/entities/persona.entity.js';
-import { Usuario } from './entities/usuario.entity.js';
-import { UsuarioController } from './usuario.controller.js';
-import { UsuarioService } from './usuario.service.js';
+import { Persona } from '../persona/entities/persona.entity';
+import { Usuario } from './entities/usuario.entity';
+import { UsuarioController } from './usuario.controller';
+import { UsuarioService } from './usuario.service';
 
 @Module({
   imports: [TypeOrmModule.forFeature([Usuario, Persona])],
