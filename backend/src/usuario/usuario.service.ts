@@ -2,10 +2,10 @@ import { BadRequestException, Injectable, NotFoundException } from '@nestjs/comm
 import { InjectRepository } from '@nestjs/typeorm';
 import argon2 from 'argon2';
 import { Repository } from 'typeorm';
-import { Persona } from '../persona/entities/persona.entity.js';
-import { CreateUsuarioDto } from './dto/create-usuario.dto.js';
-import { UpdateUsuarioDto } from './dto/update-usuario.dto.js';
-import { Usuario } from './entities/usuario.entity.js';
+import { Persona } from '../persona/entities/persona.entity';
+import { CreateUsuarioDto } from './dto/create-usuario.dto';
+import { UpdateUsuarioDto } from './dto/update-usuario.dto';
+import { Usuario } from './entities/usuario.entity';
 
 // Parámetros mínimos de OWASP para Argon2id (los mismos de ms-identidad en AulaConecta)
 const OPCIONES_HASH = { type: argon2.argon2id, memoryCost: 19_456, timeCost: 2, parallelism: 1 } as const;
@@ -13,11 +13,12 @@ const OPCIONES_HASH = { type: argon2.argon2id, memoryCost: 19_456, timeCost: 2, 
 /** Lo que devuelve la API: la cuenta sin el hash de la clave. */
 export type UsuarioPublico = Omit<Usuario, 'password_hash' | 'persona'>;
 
-const publico = ({ id_usuario, id_persona, username, estado, fecha_creacion }: Usuario): UsuarioPublico => ({
+const publico = ({ id_usuario, id_persona, username, estado, correo_verificado, fecha_creacion }: Usuario): UsuarioPublico => ({
   id_usuario,
   id_persona,
   username,
   estado,
+  correo_verificado,
   fecha_creacion,
 });
 

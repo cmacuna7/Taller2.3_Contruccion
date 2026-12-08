@@ -1,9 +1,15 @@
-import { Controller, Get, Post, Body, Patch, Param, Delete, ParseUUIDPipe } from '@nestjs/common';
+import { Controller, Get, Post, Body, Patch, Param, Delete, ParseUUIDPipe, UseGuards } from '@nestjs/common';
+import { AuthGuard } from '@nestjs/passport';
 import { PersonaService } from './persona.service';
 import { CreatePersonaDto } from './dto/create-persona.dto';
 import { UpdatePersonaDto } from './dto/update-persona.dto';
+import { Roles } from '../auth/roles.decorator';
+import { RolesGuard } from '../auth/roles.guard';
 
+// Solo ADMINISTRADOR puede usar el CRUD de Persona (JWT + rol).
 @Controller('persona')
+@UseGuards(AuthGuard('jwt'), RolesGuard)
+@Roles('ADMINISTRADOR')
 export class PersonaController {
   constructor(private readonly personaService: PersonaService) {}
 
