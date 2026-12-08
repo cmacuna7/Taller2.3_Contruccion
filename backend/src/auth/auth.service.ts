@@ -151,7 +151,7 @@ export class AuthService {
     return { access_token, token_type: 'Bearer' };
   }
 
-  async listarUsuarios() {
+  listarUsuarios() {
     // No devolver nunca password_hash ni códigos de verificación.
     return this.db.query(`SELECT u.id_usuario, u.username, u.correo_verificado,
       p.nombres, p.apellidos
