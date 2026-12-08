@@ -2,9 +2,9 @@ name: CI - Backend Persona
 
 on:
   push:
-    branches: [desarrollo, pruebas, master]
+    branches: [desarrollo, pruebas, main, master]
   pull_request:
-    branches: [pruebas, master]
+    branches: [pruebas, main, master]
   workflow_dispatch:
 
 permissions:
