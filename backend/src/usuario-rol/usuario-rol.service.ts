@@ -1,11 +1,11 @@
 import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { Rol } from '../rol/entities/rol.entity.js';
-import { Usuario } from '../usuario/entities/usuario.entity.js';
-import { CreateUsuarioRolDto } from './dto/create-usuario-rol.dto.js';
-import { UpdateUsuarioRolDto } from './dto/update-usuario-rol.dto.js';
-import { UsuarioRol } from './entities/usuario-rol.entity.js';
+import { Rol } from '../rol/entities/rol.entity';
+import { Usuario } from '../usuario/entities/usuario.entity';
+import { CreateUsuarioRolDto } from './dto/create-usuario-rol.dto';
+import { UpdateUsuarioRolDto } from './dto/update-usuario-rol.dto';
+import { UsuarioRol } from './entities/usuario-rol.entity';
 
 // Asignar y revocar roles. La restricción UNIQUE(id_usuario, id_rol) evita asignar dos veces el mismo
 // rol: si se intenta, FiltroErroresBd responde 409.

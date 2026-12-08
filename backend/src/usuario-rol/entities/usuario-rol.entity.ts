@@ -1,6 +1,6 @@
 import { Column, CreateDateColumn, Entity, JoinColumn, ManyToOne, PrimaryGeneratedColumn, Unique, type Relation } from 'typeorm';
-import { Rol } from '../../rol/entities/rol.entity.js';
-import { Usuario } from '../../usuario/entities/usuario.entity.js';
+import { Rol } from '../../rol/entities/rol.entity';
+import { Usuario } from '../../usuario/entities/usuario.entity';
 
 // Tabla usuario_rol: resuelve la relación N:M entre usuario y rol. La pareja (usuario, rol) no se repite.
 @Entity({ name: 'usuario_rol' })

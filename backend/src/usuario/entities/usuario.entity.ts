@@ -1,5 +1,5 @@
-import { Column, CreateDateColumn, Entity, JoinColumn, OneToOne, PrimaryGeneratedColumn, type Relation } from 'typeorm';
-import { Persona } from '../../persona/entities/persona.entity.js';
+﻿import { Column, CreateDateColumn, Entity, JoinColumn, OneToOne, PrimaryGeneratedColumn, type Relation } from 'typeorm';
+import { Persona } from '../../persona/entities/persona.entity';
 
 // Tabla usuario: credenciales de acceso, separadas de los datos personales.
 // Cada usuario corresponde a una sola persona (id_persona único): relación persona 1 : 0..1 usuario.
@@ -25,6 +25,12 @@ export class Usuario {
   @Column({ type: 'boolean', default: true })
   estado: boolean;
 
+  @Column({ type: 'boolean', default: false })
+
+  correo_verificado: boolean;
+
+
   @CreateDateColumn({ type: 'timestamp' })
   fecha_creacion: Date;
 }
+

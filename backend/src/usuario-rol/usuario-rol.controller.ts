@@ -1,8 +1,8 @@
 import { Body, Controller, Delete, Get, HttpCode, Param, ParseUUIDPipe, Patch, Post, Query } from '@nestjs/common';
-import { CreateUsuarioRolDto } from './dto/create-usuario-rol.dto.js';
-import { FiltroUsuarioRolDto } from './dto/filtro-usuario-rol.dto.js';
-import { UpdateUsuarioRolDto } from './dto/update-usuario-rol.dto.js';
-import { UsuarioRolService } from './usuario-rol.service.js';
+import { CreateUsuarioRolDto } from './dto/create-usuario-rol.dto';
+import { FiltroUsuarioRolDto } from './dto/filtro-usuario-rol.dto';
+import { UpdateUsuarioRolDto } from './dto/update-usuario-rol.dto';
+import { UsuarioRolService } from './usuario-rol.service';
 
 // Rutas HTTP de usuario_rol: asignar (POST), consultar (GET), revocar o reactivar (PATCH) y quitar (DELETE).
 @Controller('usuario-rol')
