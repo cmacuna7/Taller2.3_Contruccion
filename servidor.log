@@ -1,0 +1,50 @@
+
+> backend@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m8:27:29 a. m.[0m] Starting compilation in watch mode...
+
+[[90m8:27:40 a. m.[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:48 a. m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:48 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigLoadedModule dependencies initialized[39m[38;5;3m +58ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:48 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:48 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:48 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +3ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:48 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +199ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +368ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPersonaModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRolModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsuarioModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsuarioRolModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +29ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +7ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPersonaController {/persona}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/persona, POST} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/persona, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/persona/:id, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/persona/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/persona/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mRolController {/rol}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/rol, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/rol, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/rol/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/rol/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/rol/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsuarioController {/usuario}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsuarioRolController {/usuario-rol}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario-rol, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario-rol, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario-rol/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario-rol/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/usuario-rol/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 12552  - [39m24/11/2026, 8:27:49 a. m. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +4ms[39m
