@@ -123,7 +123,9 @@ jobs:
           cache-dependency-path: 'backend/package-lock.json'
 
       - name: Instalar dependencias
-        run: npm ci
+        run: |
+          npm ci --ignore-scripts
+          npm rebuild argon2
 
       - name: Preparar base exclusiva de pruebas
         run: |
