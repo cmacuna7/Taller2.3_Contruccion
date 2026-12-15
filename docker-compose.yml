@@ -12,5 +12,14 @@ services:
     volumes:
       - biblioteca_pgdata:/var/lib/postgresql/data
 
+  # Correo de prueba: recibe los códigos de verificación sin enviarlos a destinatarios reales.
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: biblioteca-mailpit
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"  # interfaz web: http://localhost:8025
+      - "127.0.0.1:1025:1025"  # SMTP desde NestJS (SMTP_HOST=127.0.0.1, SMTP_PORT=1025)
+
 volumes:
   biblioteca_pgdata:
